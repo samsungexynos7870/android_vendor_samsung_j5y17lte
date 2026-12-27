@@ -21,7 +21,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib/libbauthserver.so",
             ],
             shared_libs: [
-                "libbauthtzcommon_shim_j5y17lte",
+                "libbauthtzcommon_shim",
                 "liblog",
                 "libutils",
                 "libcutils",
@@ -43,7 +43,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libbauthserver.so",
             ],
             shared_libs: [
-                "libbauthtzcommon_shim_j5y17lte",
+                "libbauthtzcommon_shim",
                 "liblog",
                 "libutils",
                 "libcutils",
